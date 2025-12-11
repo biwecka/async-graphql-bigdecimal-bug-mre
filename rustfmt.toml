@@ -1,0 +1,31 @@
+# General
+edition                     = "2024"    # default = "2015"
+style_edition               = "2021"    # default = "2015"; unstable (2024 variant is unstable)
+# edition + use_small_heuristics bug: https://github.com/rust-lang/rustfmt/issues/6538
+
+max_width                   = 100       # default = 100
+# comment_width             = 100       # default = 80; unstable; must use `wrap_comments = true`
+tab_spaces                  = 4         # default = 4
+use_small_heuristics        = "Max"
+
+# Modules
+reorder_modules             = true      # default = true
+
+# Imports
+reorder_imports             = true                  # default = true
+# group_imports             = "StdExternalCrate"    # default = "Preserve"; unstable
+imports_granularity         = "Crate"               # default = "Preserve"; unstable
+imports_layout              = "Mixed"               # default = "Mixed"; unstable
+
+# Misc
+newline_style               = "Unix"                # default = "Auto"
+use_field_init_shorthand    = true                  # default = false
+# reorder_impl_items          = true                # default = false; unstable
+# indent_style                = "Block"             # default = "Block"; unstable
+# format_code_in_doc_comments = true                # default = false; unstable
+# format_macro_matchers       = true                # default = false; unstable
+match_block_trailing_comma  = true                  # default = false; unstable
+blank_lines_upper_bound     = 3                     # default = 1; unstable
+# wrap_comments             = true                  # default = false; unstable
+type_punctuation_density    = "Wide"                # default = "Wide"; unstable
+# error_on_line_overflow      = true                # default = false; unstable
